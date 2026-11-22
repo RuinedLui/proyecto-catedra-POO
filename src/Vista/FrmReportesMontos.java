@@ -30,6 +30,7 @@ import javax.swing.table.DefaultTableModel;
  * @author Lenovo
  */
 public class FrmReportesMontos extends javax.swing.JFrame {
+    private static final org.apache.logging.log4j.Logger LOG = org.apache.logging.log4j.LogManager.getLogger();
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(FrmReportesMontos.class.getName());
 
@@ -123,6 +124,7 @@ public class FrmReportesMontos extends javax.swing.JFrame {
             });
 
         } catch (Exception ex) {
+            LOG.error("No se pudo completar la operación", ex);
             JOptionPane.showMessageDialog(
                     this,
                     "Error al cargar los reportes de montos: " + ex.getMessage(),

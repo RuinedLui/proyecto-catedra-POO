@@ -10,6 +10,7 @@ import java.util.List;
  * Crear en NetBeans como "Java Class" (no como JFrame Form).
  */
 public class FrmRetiros extends javax.swing.JFrame {
+    private static final org.apache.logging.log4j.Logger LOG = org.apache.logging.log4j.LogManager.getLogger();
 
     private final RetiroDAO retiroDAO = new RetiroDAO();
 
@@ -145,6 +146,7 @@ public class FrmRetiros extends javax.swing.JFrame {
             );
 
         } catch (SQLException e) {
+            LOG.error("No se pudo completar la operación", e);
             // Cuenta inexistente, inactiva/bloqueada, saldo insuficiente, error de BD
             lblResultado.setForeground(java.awt.Color.RED);
             lblResultado.setText("No se pudo realizar el retiro.");
@@ -228,6 +230,7 @@ public class FrmRetiros extends javax.swing.JFrame {
             }
 
         } catch (SQLException e) {
+            LOG.error("No se pudo completar la operación", e);
             javax.swing.JOptionPane.showMessageDialog(
                     this, "No se pudo generar el reporte: " + e.getMessage(),
                     "Error", javax.swing.JOptionPane.ERROR_MESSAGE

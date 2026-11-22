@@ -20,11 +20,13 @@ import java.sql.Connection;
  * @author Lenovo
  */
 public class BancoAcademico_UDB {
+    private static final org.apache.logging.log4j.Logger LOG = org.apache.logging.log4j.LogManager.getLogger();
 
     /**
      * @param args the command line arguments
      */
     public static void main(String[] args) {
+        LOG.info("Inicio de Banco Académico UDB");
         // TODO code application logic here
         Connection conexion = ConexionDB.conectar();
 

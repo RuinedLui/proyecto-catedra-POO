@@ -142,6 +142,7 @@ public class FrmReporteCuentasActivas extends JFrame {
             }
 
         } catch (SQLException e) {
+            org.apache.logging.log4j.LogManager.getLogger().error("Error al ejecutar la operación", e);
 
             JOptionPane.showMessageDialog(
                     this,

@@ -1,0 +1,20 @@
+2026-11-22 02:03:54 INFO  bancoacademico_udb.BancoAcademico_UDB - Inicio de Banco Académico UDB
+2026-11-22 02:04:22 ERROR Conexion.ConexionDB - No se encontro el Driver JDBC de MySQL.
+java.lang.ClassNotFoundException: com.mysql.cj.jdbc.Driver
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:580)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:502)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:478)
+	at java.base/java.lang.Class.forName(Class.java:468)
+	at Conexion.ConexionDB.conectar(ConexionDB.java:22)
+	at REPL.$JShell$2.do_it$($JShell$2.java:8)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at jdk.jshell/jdk.jshell.execution.DirectExecutionControl.invoke(DirectExecutionControl.java:230)
+	at jdk.jshell/jdk.jshell.execution.RemoteExecutionControl.invoke(RemoteExecutionControl.java:121)
+	at jdk.jshell/jdk.jshell.execution.DirectExecutionControl.invoke(DirectExecutionControl.java:128)
+	at jdk.jshell/jdk.jshell.execution.ExecutionControlForwarder.processCommand(ExecutionControlForwarder.java:148)
+	at jdk.jshell/jdk.jshell.execution.ExecutionControlForwarder.commandLoop(ExecutionControlForwarder.java:266)
+	at jdk.jshell/jdk.jshell.execution.Util.forwardExecutionControl(Util.java:80)
+	at jdk.jshell/jdk.jshell.execution.Util.forwardExecutionControlAndIO(Util.java:151)
+	at jdk.jshell/jdk.jshell.execution.RemoteExecutionControl.main(RemoteExecutionControl.java:74)

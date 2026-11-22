@@ -27,6 +27,7 @@ import javax.swing.SwingConstants;
  * @author Lenovo
  */
 public class FrmTransferencias extends javax.swing.JFrame {
+    private static final org.apache.logging.log4j.Logger LOG = org.apache.logging.log4j.LogManager.getLogger();
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(FrmTransferencias.class.getName());
 
@@ -155,6 +156,7 @@ public class FrmTransferencias extends javax.swing.JFrame {
                 limpiarCampos();
             }
         } catch (Exception ex) {
+            LOG.error("No se pudo completar la operación", ex);
             JOptionPane.showMessageDialog(this,
                     ex.getMessage(),
                     "No se pudo completar la transferencia",

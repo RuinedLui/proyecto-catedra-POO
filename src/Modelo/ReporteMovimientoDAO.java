@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ReporteMovimientoDAO {
+    private static final org.apache.logging.log4j.Logger LOG = org.apache.logging.log4j.LogManager.getLogger();
 
     // Historial completo
     public List<Object[]> obtenerHistorialCompleto() {
@@ -47,7 +48,7 @@ public class ReporteMovimientoDAO {
             }
 
         } catch (Exception e) {
-            e.printStackTrace();
+            LOG.error("Error al consultar movimientos", e);
         }
 
         return lista;
@@ -97,7 +98,7 @@ public class ReporteMovimientoDAO {
             }
 
         } catch (Exception e) {
-            e.printStackTrace();
+            LOG.error("Error al consultar movimientos", e);
         }
 
         return lista;
@@ -139,7 +140,7 @@ public class ReporteMovimientoDAO {
             }
 
         } catch (Exception e) {
-            e.printStackTrace();
+            LOG.error("Error al consultar movimientos", e);
         }
 
         return lista;

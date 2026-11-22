@@ -18,6 +18,7 @@ import java.util.List;
  * @author Lenovo
  */
 public class Cuenta {
+    private static final org.apache.logging.log4j.Logger LOG = org.apache.logging.log4j.LogManager.getLogger();
     
     // 1. Atributos
     private int numeroCuenta;
@@ -86,7 +87,7 @@ public class Cuenta {
                 
                 return pstmt.executeUpdate() > 0;
             } catch (SQLException e) {
-                System.err.println("Error al insertar cuenta: " + e.getMessage());
+                LOG.error("Error al insertar cuenta", e);
                 return false;
             }
         }
@@ -113,7 +114,7 @@ public class Cuenta {
                     }
                 }
             } catch (SQLException e) {
-                System.err.println("Error al consultar cuentas del cliente: " + e.getMessage());
+                LOG.error("Error al consultar cuentas del cliente", e);
             }
             
             return lista;
@@ -130,7 +131,7 @@ public class Cuenta {
                 
                 return pstmt.executeUpdate() > 0;
             } catch (SQLException e) {
-                System.err.println("Error al actualizar saldo: " + e.getMessage());
+                LOG.error("Error al actualizar saldo", e);
                 return false;
             }
         }
@@ -147,7 +148,7 @@ public class Cuenta {
                 pstmt.setInt(5, cuenta.getNumeroCuenta());
                 return pstmt.executeUpdate() > 0;
             } catch (SQLException e) {
-                System.err.println("Error al actualizar cuenta: " + e.getMessage());
+                LOG.error("Error al actualizar cuenta", e);
                 return false;
             }
         }
@@ -162,7 +163,7 @@ public class Cuenta {
                 
                 return pstmt.executeUpdate() > 0;
             } catch (SQLException e) {
-                System.err.println("Error al eliminar cuenta: " + e.getMessage());
+                LOG.error("Error al eliminar cuenta", e);
                 return false;
             }
         }

@@ -17,6 +17,7 @@ import java.util.List;
  * @author Lenovo
  */
 public class Cliente {
+    private static final org.apache.logging.log4j.Logger LOG = org.apache.logging.log4j.LogManager.getLogger();
 
     private int codigoCliente;
     private String dui;
@@ -98,7 +99,7 @@ public class Cliente {
                 
                 return pstmt.executeUpdate() > 0;
             } catch (SQLException e) {
-                System.err.println("Error al insertar cliente: " + e.getMessage());
+                LOG.error("Error al insertar cliente", e);
                 return false;
             }
         }
@@ -125,7 +126,7 @@ public class Cliente {
                     lista.add(c);
                 }
             } catch (SQLException e) {
-                System.err.println("Error al consultar clientes: " + e.getMessage());
+                LOG.error("Error al consultar clientes", e);
             }
             
             return lista;
@@ -142,7 +143,7 @@ public class Cliente {
                 
                 return pstmt.executeUpdate() > 0;
             } catch (SQLException e) {
-                System.err.println("Error al actualizar estado: " + e.getMessage());
+                LOG.error("Error al actualizar estado", e);
                 return false;
             }
         }
@@ -161,7 +162,7 @@ public class Cliente {
                 pstmt.setInt(7, cliente.getCodigoCliente());
                 return pstmt.executeUpdate() > 0;
             } catch (SQLException e) {
-                System.err.println("Error al actualizar cliente: " + e.getMessage());
+                LOG.error("Error al actualizar cliente", e);
                 return false;
             }
         }
@@ -176,7 +177,7 @@ public class Cliente {
                 
                 return pstmt.executeUpdate() > 0;
             } catch (SQLException e) {
-                System.err.println("Error al eliminar cliente: " + e.getMessage());
+                LOG.error("Error al eliminar cliente", e);
                 return false;
             }
         }  
