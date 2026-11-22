@@ -89,12 +89,13 @@ public class FrmPrincipal extends javax.swing.JFrame {
     // Menú lateral
     javax.swing.JPanel menu = new javax.swing.JPanel();
     menu.setBackground(new java.awt.Color(235, 240, 247));
-    menu.setLayout(new java.awt.GridLayout(11, 1, 10, 10));
+    menu.setLayout(new java.awt.GridLayout(12, 1, 10, 10));
     menu.setPreferredSize(new java.awt.Dimension(250, 0));
 
     javax.swing.JButton btnClientes = new javax.swing.JButton("Clientes");
     javax.swing.JButton btnCuentas = new javax.swing.JButton("Cuentas");
     javax.swing.JButton btnDepositos = new javax.swing.JButton("Depósitos");
+    javax.swing.JButton btnRetiros = new javax.swing.JButton("Retiros");
     javax.swing.JButton btnTransferencias = new javax.swing.JButton("Transferencias");
     javax.swing.JButton btnReporte = new javax.swing.JButton("Cuentas activas");
     javax.swing.JButton btnReportesMontos = new javax.swing.JButton("Reportes de montos");
@@ -107,6 +108,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
     menu.add(btnClientes);
     menu.add(btnCuentas);
     menu.add(btnDepositos);
+    menu.add(btnRetiros);
     menu.add(btnTransferencias);
     menu.add(btnReportesMontos);
     menu.add(btnReporte);
@@ -136,6 +138,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
     btnSalir.addActionListener(e -> System.exit(0));
     btnReportesMontos.addActionListener(e -> new FrmReportesMontos().setVisible(true));
     btnDepositos.addActionListener(e -> new FrmDepositos().setVisible(true));
+    btnRetiros.addActionListener(e -> new FrmRetiros().setVisible(true));
 
     btnClientesRegistrados.addActionListener(e -> new FrmReporteClientes().setVisible(true));
     btnHistorialMovimientos.addActionListener(e -> new FrmReporteMovimientos().setVisible(true));
