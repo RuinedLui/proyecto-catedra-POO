@@ -1,3 +1,9 @@
 /build/
 /dist/
 /nbproject/private/
+
+*~
+!/build.xml
+!/nbproject/*.xml
+!/web/META-INF/context.xml
+!/web/WEB-INF/web.xml
