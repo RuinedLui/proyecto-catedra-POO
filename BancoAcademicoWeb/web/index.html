@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Banco Académico UDB - Administrador</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f5fa;
+            color: #26364a;
+        }
+
+        header {
+            background: #19375d;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin-bottom: 0;
+        }
+
+        main {
+            max-width: 1050px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .bienvenida {
+            margin-bottom: 30px;
+        }
+
+        .bienvenida h2 {
+            color: #19375d;
+        }
+
+        .contenedor {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #dce3ec;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .tarjeta h3 {
+            color: #19375d;
+        }
+
+        .tarjeta p {
+            min-height: 45px;
+            line-height: 1.5;
+        }
+
+        .boton {
+            display: inline-block;
+            background: #19375d;
+            color: white;
+            padding: 11px 17px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .boton:hover {
+            background: #285687;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #667085;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>BANCO ACADÉMICO UDB</h1>
+        <p>Panel de administración</p>
+    </header>
+
+    <main>
+
+        <section class="bienvenida">
+            <h2>Bienvenido al sistema bancario</h2>
+            <p>Seleccione el módulo que desea consultar.</p>
+        </section>
+
+        <section class="contenedor">
+
+            <div class="tarjeta">
+                <h3>Gestión de clientes</h3>
+                <p>Consultar los clientes registrados en el banco.</p>
+                <a class="boton" href="ClientesServlet">
+                    Consultar clientes
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Gestión de cuentas</h3>
+                <p>Consultar cuentas bancarias, saldos y estados.</p>
+                <a class="boton" href="CuentaServlet">
+                    Consultar cuentas
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Reportes bancarios</h3>
+                <p>Consultar reportes de clientes, cuentas y movimientos.</p>
+                <a class="boton" href="ReportesServlet">
+                    Ver reportes
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Sistema Bancario Académico UDB - Fase 3
+    </footer>
+
+</body>
+</html>
